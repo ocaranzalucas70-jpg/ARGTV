@@ -1,3 +1,4 @@
+// ARGTV - actualización de despliegue
 // ARGTV Worker - EPG + control remoto entre teléfonos
 
 const EPG_SOURCE =
